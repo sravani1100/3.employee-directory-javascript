@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Side Bar</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+    <script type="module" src="../script/script.js" defer></script>
+</head>
+
+<body>
+    <aside class="side-bar" id="sideBar">
+        <div class="side-bar-header">
+            <div class="logo-container">
+                <img src="../assets/images/TezoLogo.svg" alt="tezo" class="logo-icon">
+            </div>
+            <button class="collapse-btn" id="collapseSidebar">
+                <img src="../assets/images/handle.png" alt="handle button">
+            </button>
+        </div>
+        <div class="side-bar-menu">
+            <span class="menu-label">ALL</span>
+            <a href="dashboard.html" class="menu-item menu-item-dashboard" id="dashboard">
+                <img src="../assets/Horizontal nav/Dashboard.svg" alt="dashboard" class="menu-item-icon">
+                <span class="menu-text">Dashboard</span>
+            </a>
+            <a href="employees.html" class="menu-item menu-item-emp">
+                <img src="../assets/Horizontal nav/Employees.svg" alt="employee">
+                <span class="menu-text">Employees</span>
+            </a>
+            <span class="menu-label menu-label-item">ROLE / USER MANAGEMENT</span>
+            <a href="roles.html" class="menu-item menu-item-role">
+                <span><img src="../assets/Horizontal nav/Roles.svg" alt="roles"></span>
+                <span class="menu-text">Roles</span>
+                <span class="menu-item-arrow"><img src="../assets/images/arrow-right.png" alt="right-arrow"></span>
+            </a>
+            <a href="accessRights.html" class="menu-item">
+                <img src="../assets/Horizontal nav/assign user.svg" alt="asign user">
+                <span class="menu-text">Access rights</span>
+                <span class="menu-item-arrow"><img src="../assets/images/arrow-right.png" alt="right-arrow"></span>
+            </a>
+        </div>
+        <div class="update-card-container">
+            <div class="update-card">
+                <h4 class="update-title single-line">Install new update 2.3.1A</h4>
+                <p class="update-description">Allow to launch the new update for the AD application</p>
+                <div class="update-actions">
+                    <button class="btn btn-primary">Dismiss</button>
+                    <button class="btn btn-danger">Accept</button>
+                </div>
+            </div>
+        </div>
+    </aside>
+</body>
+
+</html>

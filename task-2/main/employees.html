@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employees</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap">
+    <link rel="stylesheet" href="../styles/styles.css">
+    <script type="module" src="../script/script.js" defer></script>
+</head>
+
+<body>
+    <div class="container">
+        <side-bar></side-bar>
+        <main class="main-content">
+            <header class="top-bar">
+                <search-bar></search-bar>
+            </header>
+
+            <div class="page-container">
+                <div class="page-header">
+                    <div>
+                        <h3 class="page-title">Employees</h3>
+                        <p class="page-subtitle">Find all of your company's employee accounts and their associated
+                            roles.</p>
+                    </div>
+                    <div class="header-actions">
+                        <button class="btn btn-outline" style="width: 8.5rem;">
+                            <img src="../assets/images/Masked Icon.png" alt="export-icon">
+                            EXPORT
+                        </button>
+                        <button class="btn btn-danger btn-add">
+                            <span>&#43;</span>
+                            ADD EMPLOYEE
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="alphabet-filter" id="alphabetOrderList">
+                    <button class="alpha-btn-img"><img src="../assets/images/Vector.png" alt="filter-icon" class="btn-icon"></button>
+                </div>
+
+                <div class="content-filters">
+                    <div class="filters-left">
+                        <span class="filter-label">Filter <img src="../assets/images/bars.png" alt="filter-icon" class="filter-label-icon"></span>
+                        <select class="custom-select"><option>Status</option></select>
+                        <select class="custom-select"><option>Location</option></select>
+                        <select class="custom-select"><option>Department</option></select>
+                    </div>
+                    <div class="filter-right">
+                        <button class="btn btn-outline" style="border: 0.03rem solid rgb(246, 72, 66); color: rgb(246, 72, 66);">Reset</button>
+                        <button class="btn btn-danger">Apply</button>
+                    </div>
+                </div>
+
+                <div class="table-tools">
+                    <div class="table-left-tools">
+                        <img src="../assets/Interface/arrow-turn left -down.svg" alt="arrow-turn-left-down-icon">
+                        <button class="table-btn btn btn btn-danger" style="opacity: 0.5; position: relative; z-index: -1;">Delete</button>
+                    </div>
+                    <div class="table-right-tools">
+                        <img src="../assets/Interface/table-add.svg" alt="table-add-icon">
+                    </div>
+                </div>
+
+                <div class="table-container">
+                    <table class="employee-table">
+                        <thead>
+                            <tr>
+                                <th><input type="checkbox"></th>
+                                <th>USER
+                                    <img src="../assets/images/dropdown.png" alt="dropdown">
+                                </th>
+                                <th>LOCATION <img src="../assets/images/dropdown.png" alt="dropdown"></th>
+                                <th>DEPARTMENT <img src="../assets/images/dropdown.png" alt="dropdown"></th>
+                                <th>ROLE <img src="../assets/images/dropdown.png" alt="dropdown"></th>
+                                <th>EMP NO <img src="../assets/images/dropdown.png" alt="dropdown"></th>
+                                <th>STATUS <img src="../assets/images/dropdown.png" alt="dropdown"></th>
+                                <th>JOIN DT <img src="../assets/images/dropdown.png" alt="dropdown"></th>
+                                <th style="font-size: 1rem; font-weight: 700;">...</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td>
+                                    <div class="user-cell">
+                                        <img src="../assets/images/avatar-1.png" alt="avatar-1">
+                                        <div class="user-cell-info">
+                                            <span class="user-name-cell">Edgar Jones</span>
+                                            <span class="user-email-cell">edgar@Tezo.com</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Hyderabad</td>
+                                <td>Product Engg</td>
+                                <td class="single-line">Full-stack Developer</td>
+                                <td>TZ002341</td>
+                                <td><span class="status-badge">Active</span></td>
+                                <td>12/03/2023</td>
+                                <td style="font-size: 1rem; font-weight: 700;">...</td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td>
+                                    <div class="user-cell">
+                                        <img src="../assets/images/avatar-1.png" alt="avatar-1">
+                                        <div class="user-cell-info">
+                                            <span class="user-name-cell">Edgar Jones</span>
+                                            <span class="user-email-cell">edgar@Tezo.com</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Hyderabad</td>
+                                <td>Product Engg</td>
+                                <td>Full-stack Developer</td>
+                                <td>TZ002341</td>
+                                <td><span class="status-badge">Active</span></td>
+                                <td>12/03/2023</td>
+                                <td style="font-size: 1rem; font-weight: 700;">...</td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td>
+                                    <div class="user-cell">
+                                        <img src="../assets/images/avatar-1.png" alt="avatar-1">
+                                        <div class="user-cell-info">
+                                            <span class="user-name-cell">Edgar Jones</span>
+                                            <span class="user-email-cell">edgar@Tezo.com</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Hyderabad</td>
+                                <td>Product Engg</td>
+                                <td>Full-stack Developer</td>
+                                <td>TZ002341</td>
+                                <td><span class="status-badge">Active</span></td>
+                                <td>12/03/2023</td>
+                                <td style="font-size: 1rem; font-weight: 700;">...</td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td>
+                                    <div class="user-cell">
+                                        <img src="../assets/images/avatar-1.png" alt="avatar-1">
+                                        <div class="user-cell-info">
+                                            <span class="user-name-cell">Edgar Jones</span>
+                                            <span class="user-email-cell">edgar@Tezo.com</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Hyderabad</td>
+                                <td>Product Engg</td>
+                                <td>Full-stack Developer</td>
+                                <td>TZ002341</td>
+                                <td><span class="status-badge">Active</span></td>
+                                <td>12/03/2023</td>
+                                <td style="font-size: 1rem; font-weight: 700;">...</td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td>
+                                    <div class="user-cell">
+                                        <img src="../assets/images/avatar-1.png" alt="avatar-1">
+                                        <div class="user-cell-info">
+                                            <span class="user-name-cell">Edgar Jones</span>
+                                            <span class="user-email-cell">edgar@Tezo.com</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Hyderabad</td>
+                                <td>Product Engg</td>
+                                <td>Full-stack Developer</td>
+                                <td>TZ002341</td>
+                                <td><span class="status-badge">Active</span></td>
+                                <td>12/03/2023</td>
+                                <td style="font-size: 1rem; font-weight: 700;">...</td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td>
+                                    <div class="user-cell">
+                                        <img src="../assets/images/avatar-1.png" alt="avatar-1">
+                                        <div class="user-cell-info">
+                                            <span class="user-name-cell">Edgar Jones</span>
+                                            <span class="user-email-cell">edgar@Tezo.com</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Hyderabad</td>
+                                <td>Product Engg</td>
+                                <td>Full-stack Developer</td>
+                                <td>TZ002341</td>
+                                <td><span class="status-badge">Active</span></td>
+                                <td>12/03/2023</td>
+                                <td style="font-size: 1rem; font-weight: 700;">...</td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td>
+                                    <div class="user-cell">
+                                        <img src="../assets/images/avatar-1.png" alt="avatar-1">
+                                        <div class="user-cell-info">
+                                            <span class="user-name-cell">Edgar Jones</span>
+                                            <span class="user-email-cell">edgar@Tezo.com</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Hyderabad</td>
+                                <td>Product Engg</td>
+                                <td>Full-stack Developer</td>
+                                <td>TZ002341</td>
+                                <td><span class="status-badge">Active</span></td>
+                                <td>12/03/2023</td>
+                                <td style="font-size: 1rem; font-weight: 700;">...</td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td>
+                                    <div class="user-cell">
+                                        <img src="../assets/images/avatar-1.png" alt="avatar-1">
+                                        <div class="user-cell-info">
+                                            <span class="user-name-cell">Edgar Jones</span>
+                                            <span class="user-email-cell">edgar@Tezo.com</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Hyderabad</td>
+                                <td>Product Engg</td>
+                                <td>Full-stack Developer</td>
+                                <td>TZ002341</td>
+                                <td><span class="status-badge">Active</span></td>
+                                <td>12/03/2023</td>
+                                <td style="font-size: 1rem; font-weight: 700;">...</td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td>
+                                    <div class="user-cell">
+                                        <img src="../assets/images/avatar-1.png" alt="avatar-1">
+                                        <div class="user-cell-info">
+                                            <span class="user-name-cell">Edgar Jones</span>
+                                            <span class="user-email-cell">edgar@Tezo.com</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Hyderabad</td>
+                                <td>Product Engg</td>
+                                <td>Full-stack Developer</td>
+                                <td>TZ002341</td>
+                                <td><span class="status-badge">Active</span></td>
+                                <td>12/03/2023</td>
+                                <td style="font-size: 1rem; font-weight: 700;">...</td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td>
+                                    <div class="user-cell">
+                                        <img src="../assets/images/avatar-1.png" alt="avatar-1">
+                                        <div class="user-cell-info">
+                                            <span class="user-name-cell">Edgar Jones</span>
+                                            <span class="user-email-cell">edgar@Tezo.com</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Hyderabad</td>
+                                <td>Product Engg</td>
+                                <td>Full-stack Developer</td>
+                                <td>TZ002341</td>
+                                <td><span class="status-badge">Active</span></td>
+                                <td>12/03/2023</td>
+                                <td style="font-size: 1rem; font-weight: 700;">...</td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td>
+                                    <div class="user-cell">
+                                        <img src="../assets/images/avatar-1.png" alt="avatar-1">
+                                        <div class="user-cell-info">
+                                            <span class="user-name-cell">Edgar Jones</span>
+                                            <span class="user-email-cell">edgar@Tezo.com</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Hyderabad</td>
+                                <td>Product Engg</td>
+                                <td>Full-stack Developer</td>
+                                <td>TZ002341</td>
+                                <td><span class="status-badge">Active</span></td>
+                                <td>12/03/2023</td>
+                                <td style="font-size: 1rem; font-weight: 700;">...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>
